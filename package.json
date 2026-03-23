@@ -1,0 +1,12 @@
+{
+  "name": "remoat-cloud",
+  "version": "1.0.0",
+  "description": "Cloud instance of Remoat",
+  "main": "start.js",
+  "dependencies": {
+    "remoat": "latest"
+  },
+  "scripts": {
+    "start": "node start.js"
+  }
+}
